@@ -43,9 +43,3 @@ This repository documents my hands-on practical labs, technical reports, and def
 * **Log Analysis & Services:** Linux CLI (`grep`, `tail`), Windows Event Viewer, Apache HTTP Server (`apache2`)
 * **Frameworks:** MITRE ATT&CK, Lockheed Martin Cyber Kill Chain
 ---
-
-## 🛠️ Tools & Platforms Used
-* **Virtualization:** Oracle VirtualBox
-* **Operating Systems:** Kali Linux, Windows 10
-* **Training & Labs:** TryHackMe
-* **Networking & Diagnostics:** `ping`, `ipconfig`, `ip`, Windows Defender Firewall
