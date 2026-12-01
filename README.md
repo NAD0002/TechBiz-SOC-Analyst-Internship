@@ -25,6 +25,23 @@ This repository documents my hands-on practical labs, technical reports, and def
 | **Task 4** | **Linux Basics & Log Files (`/var/log`)** | Essential Linux CLI commands (`ls`, `grep`, `tail`), `/var/log` structure (`auth.log`, `syslog`, `cron.log`, `kern.log`), live authentication monitoring & failed login searches, TryHackMe (*Linux Fundamentals Pt1*, *Intro to Logs*) | [View Report](./Week-02-Linux-Windows-and-Log-Analysis/Week2_Task4.pdf) | 10/10 |
 | **Task 5** | **Windows Logs & Event Viewer (Event IDs)** | Windows Event Viewer navigation, critical Security & System Event IDs (`4625`, `1102`, `4657`, `4688`, `41`), hands-on Event ID `4625` (failed logon) filtering & status code analysis, TryHackMe (*Windows Fundamentals 1*, *Investigating Windows*) | [View Report](./Week-02-Linux-Windows-and-Log-Analysis/Week2_Task5.pdf) | 10/10 |
 | **Task 6** | **Understanding Logs & Log Analysis Basics** | Log categories (System, Security, Application, Network, Web Server), security baselining, Apache web server deployment & `access.log` analysis (normal `200` vs. reconnaissance `404` requests), TryHackMe (*Intro to Logs*, *Investigating Windows*) | [View Report](./Week-02-Linux-Windows-and-Log-Analysis/Week2_Task6.pdf) | 10/10 |
+
+### Week 3: Malware, Threat Frameworks & Packet Analysis
+| Task | Topic | Key Concepts & Practical Work | Report | Score |
+| :--- | :--- | :--- | :--- | :--- |
+| **Task 7** | **Malware Types & Common Attacks** | Malware families (Virus, Worm, Trojan, Ransomware, Spyware, Rootkit), mechanisms & SOC detection indicators for Phishing, DoS/DDoS, MITM, and Brute Force, TryHackMe (*Common Attacks*, *Vulnerabilities 101*) | [View Report](./Week-03-Threats-Frameworks-and-Wireshark/Week3_Task7.pdf) | 10/10 |
+| **Task 8** | **Cyber Kill Chain + MITRE ATT&CK Intro** | 7-stage Lockheed Martin Cyber Kill Chain & defensive choke points, MITRE ATT&CK Tactics/Techniques (`TA0007` Discovery deep dive), end-to-end phishing-to-exfiltration kill chain mapping | [View Report](./Week-03-Threats-Frameworks-and-Wireshark/Week3_Task8.pdf) | 7/10 |
+| **Task 9** | **Network Traffic Analysis — Wireshark Basics** | Live packet capture on `eth0`, display filters (`dns`, `http`, `ip.addr`, `tcp.port`), layer-by-layer TCP/IP inspection of an HTTP `GET` packet & cleartext traffic risks, TryHackMe (*Network Traffic Basics*, *Traffic Analysis Essentials*) | [View Report](./Week-03-Threats-Frameworks-and-Wireshark/Week3_Task9.pdf) | 10/10 |
+
+---
+
+## 🛠️ Tools & Platforms Used
+* **Virtualization:** Oracle VirtualBox
+* **Operating Systems:** Kali Linux, Windows 10
+* **Training & Labs:** TryHackMe
+* **Packet & Network Analysis:** Wireshark, `ping`, `ipconfig`, `ip`, Windows Defender Firewall
+* **Log Analysis & Services:** Linux CLI (`grep`, `tail`), Windows Event Viewer, Apache HTTP Server (`apache2`)
+* **Frameworks:** MITRE ATT&CK, Lockheed Martin Cyber Kill Chain
 ---
 
 ## 🛠️ Tools & Platforms Used
