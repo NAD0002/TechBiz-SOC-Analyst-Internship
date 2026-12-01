@@ -30,7 +30,7 @@ This repository documents my hands-on practical labs, technical reports, and def
 | Task | Topic | Key Concepts & Practical Work | Report | Score |
 | :--- | :--- | :--- | :--- | :--- |
 | **Task 7** | **Malware Types & Common Attacks** | Malware families (Virus, Worm, Trojan, Ransomware, Spyware, Rootkit), mechanisms & SOC detection indicators for Phishing, DoS/DDoS, MITM, and Brute Force, TryHackMe (*Common Attacks*, *Vulnerabilities 101*) | [View Report](./Week-03-Threats-Frameworks-and-Wireshark/Week3_Task7.pdf) | 10/10 |
-| **Task 8** | **Cyber Kill Chain + MITRE ATT&CK Intro** | 7-stage Lockheed Martin Cyber Kill Chain & defensive choke points, MITRE ATT&CK Tactics/Techniques (`TA0007` Discovery deep dive), end-to-end phishing-to-exfiltration kill chain mapping | [View Report](./Week-03-Threats-Frameworks-and-Wireshark/Week3_Task8.pdf) | 7/10 |
+| **Task 8** | **Cyber Kill Chain + MITRE ATT&CK Intro** | 7-stage Lockheed Martin Cyber Kill Chain & defensive choke points, MITRE ATT&CK Tactics/Techniques, end-to-end phishing-to-exfiltration kill chain mapping | [View Report](./Week-03-Threats-Frameworks-and-Wireshark/Week3_Task8.pdf) | 7/10 |
 | **Task 9** | **Network Traffic Analysis — Wireshark Basics** | Live packet capture on `eth0`, display filters (`dns`, `http`, `ip.addr`, `tcp.port`), layer-by-layer TCP/IP inspection of an HTTP `GET` packet & cleartext traffic risks, TryHackMe (*Network Traffic Basics*, *Traffic Analysis Essentials*) | [View Report](./Week-03-Threats-Frameworks-and-Wireshark/Week3_Task9.pdf) | 10/10 |
 
 ---
