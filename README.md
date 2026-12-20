@@ -33,6 +33,13 @@ This repository documents my hands-on practical labs, technical reports, and def
 | **Task 8** | **Cyber Kill Chain + MITRE ATT&CK Intro** | 7-stage Lockheed Martin Cyber Kill Chain & defensive choke points, MITRE ATT&CK Tactics/Techniques, end-to-end phishing-to-exfiltration kill chain mapping | [View Report](./Week-03-Threats-Frameworks-and-Wireshark/Week3_Task8.pdf) | 7/10 |
 | **Task 9** | **Network Traffic Analysis — Wireshark Basics** | Live packet capture on `eth0`, display filters (`dns`, `http`, `ip.addr`, `tcp.port`), layer-by-layer TCP/IP inspection of an HTTP `GET` packet & cleartext traffic risks, TryHackMe (*Network Traffic Basics*, *Traffic Analysis Essentials*) | [View Report](./Week-03-Threats-Frameworks-and-Wireshark/Week3_Task9.pdf) | 10/10 |
 
+### Week 4: SIEM Foundations, Splunk Ingestion & Monitoring
+| Task | Topic | Key Concepts & Practical Work | Report | Score |
+| :--- | :--- | :--- | :--- | :--- |
+| **Task 10** | **What is SIEM? + Install Splunk** | SIEM architecture (collection, correlation, alerting, dashboards), Splunk Free lab deployment & dashboard verification, TryHackMe (*Introduction to SIEM*) | [View Report](./Week-04-SIEM-Splunk-Monitoring/Week4_Task10.pdf) | 10/10 |
+| **Task 11** | **Ingest Logs into SIEM + Basic Searches** | Log ingestion into Splunk, SPL search queries, time-range filtering & failed-login counts, TryHackMe (*Introduction to SIEM*) | [View Report](./Week-04-SIEM-Splunk-Monitoring/Week4_Task11.pdf) | 10/10 |
+| **Task 12** | **SIEM Dashboards & Alerts** | Multi-panel Splunk dashboard visualizations, threshold-based alert rule configuration & trigger testing, TryHackMe (*Introduction to SIEM*) | [View Report](./Week-04-SIEM-Splunk-Monitoring/Week4_Task12.pdf) | 10/10 |
+
 ---
 
 ## 🛠️ Tools & Platforms Used
@@ -42,4 +49,5 @@ This repository documents my hands-on practical labs, technical reports, and def
 * **Packet & Network Analysis:** Wireshark, `ping`, `ipconfig`, `ip`, Windows Defender Firewall
 * **Log Analysis & Services:** Linux CLI (`grep`, `tail`), Windows Event Viewer, Apache HTTP Server (`apache2`)
 * **Frameworks:** MITRE ATT&CK, Lockheed Martin Cyber Kill Chain
+* **SIEM & Querying:** Splunk Free, SPL (Search Processing Language), Wazuh
 ---
