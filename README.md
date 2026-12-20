@@ -40,6 +40,12 @@ This repository documents my hands-on practical labs, technical reports, and def
 | **Task 11** | **Ingest Logs into SIEM + Basic Searches** | Log ingestion into Splunk, SPL search queries, time-range filtering & failed-login counts, TryHackMe (*Introduction to SIEM*) | [View Report](./Week-04-SIEM-Splunk-Monitoring/Week4_Task11.pdf) | 10/10 |
 | **Task 12** | **SIEM Dashboards & Alerts** | Multi-panel Splunk dashboard visualizations, threshold-based alert rule configuration & trigger testing, TryHackMe (*Introduction to SIEM*) | [View Report](./Week-04-SIEM-Splunk-Monitoring/Week4_Task12.pdf) | 10/10 |
 
+### Week 5: Phishing Analysis, Threat Intelligence & Incident Detection
+| Task | Topic | Key Concepts & Practical Work | Report | Score |
+| :--- | :--- | :--- | :--- | :--- |
+| **Task 13** | **Phishing Email Analysis** | Email header analysis (`From`, `Return-Path`, `SPF`/`DKIM`), spoofing & social engineering red flags, safe URL inspection via VirusTotal, final verdict reporting, TryHackMe (*Phishing Analysis Fundamentals*) | [View Report](./Week-05-Phishing-ThreatIntel-and-Incident-Detection/Week5_Task13.pdf) | 10/10 |
+| **Task 14** | **Threat Intelligence & IOCs** | IOC types (IPs, domains, URLs, file hashes), IP reputation checks on AbuseIPDB, hash lookups on VirusTotal, evidence-based verdicts, TryHackMe (*Threat Intelligence Tools*, *Intro to Cyber Threat Intel*) | [View Report](./Week-05-Phishing-ThreatIntel-and-Incident-Detection/Week5_Task14.pdf) | 10/10 |
+| **Task 15** | **Incident Detection — Investigate an Attack in Logs** | Detecting failed-login/brute-force spikes (`Event ID 4625`), identifying source IPs & attempt counts, checking for correlated successes (`Event ID 4624`), building an attack timeline, TryHackMe (*Investigating Windows*, *Juicy Details*) | [View Report](./Week-05-Phishing-ThreatIntel-and-Incident-Detection/Week5_Task15.pdf) | 10/10 |
 ---
 
 ## 🛠️ Tools & Platforms Used
@@ -50,4 +56,5 @@ This repository documents my hands-on practical labs, technical reports, and def
 * **Log Analysis & Services:** Linux CLI (`grep`, `tail`), Windows Event Viewer, Apache HTTP Server (`apache2`)
 * **Frameworks:** MITRE ATT&CK, Lockheed Martin Cyber Kill Chain
 * **SIEM & Querying:** Splunk Free, SPL (Search Processing Language), Wazuh
+* **Threat Intelligence & Analysis:** VirusTotal, AbuseIPDB, Cisco Talos Intelligence Incident detection and response, Email Header Analysis (`SPF`/`DKIM`)
 ---
