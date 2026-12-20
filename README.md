@@ -56,5 +56,5 @@ This repository documents my hands-on practical labs, technical reports, and def
 * **Log Analysis & Services:** Linux CLI (`grep`, `tail`), Windows Event Viewer, Apache HTTP Server (`apache2`)
 * **Frameworks:** MITRE ATT&CK, Lockheed Martin Cyber Kill Chain
 * **SIEM & Querying:** Splunk Free, SPL (Search Processing Language), Wazuh
-* **Threat Intelligence & Analysis:** VirusTotal, AbuseIPDB, Cisco Talos Intelligence Incident detection and response, Email Header Analysis (`SPF`/`DKIM`)
+* **Threat Intelligence & Analysis:** VirusTotal, AbuseIPDB, Cisco Talos Intelligence, Incident detection and response, Email Header Analysis (`SPF`/`DKIM`)
 ---
