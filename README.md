@@ -52,7 +52,7 @@ This repository documents my hands-on practical labs, technical reports, and def
 | :--- | :--- | :--- | :--- | :--- |
 | **Task 16** | **Incident Response Process (NIST Phases)** | 6 NIST IR phases, short- vs. long-term containment, L1-to-L2 escalation criteria, May 2017 NHS WannaCry case study, TryHackMe (*Introduction to SIEM*) | [View Report](./Week-06-Incident-Response-and-Capstone/Week6_Task16.pdf) | 10/10 |
 | **Task 17** | **Hands-on Investigation (LetsDefend)** | Alert **SOC336** (EventID 314, CVE-2025-21298 RTF/OLE RCE) triage, VirusTotal enrichment, `OUTLOOK.EXE` → `cmd.exe` → `regsvr32.exe` analysis, host containment & True Positive closure, TryHackMe (*SOC L1 Alert Triage*) | [View Report](./Week-06-Incident-Response-and-Capstone/Week6_Task17.pdf) | 10/10 |
-| **Task 18** | **CAPSTONE — Full Incident Investigation + Report** | End-to-end investigation of Alert **SOC338** (EventID 316, Lumma Stealer via ClickFix), telemetry timeline, defanged IOCs, MITRE ATT&CK mapping, recommendations & True Positive closure | [View Report](./Week-06-Incident-Response-and-Capstone/Week6_Task18.pdf) | 10/10 |
+| **Task 18** | **CAPSTONE — Full Incident Investigation + Report** | End-to-end investigation of Alert **SOC338** (EventID 316, Lumma Stealer via ClickFix), telemetry timeline, defanged IOCs, MITRE ATT&CK mapping, recommendations & True Positive closure | [View Report](./Week-06-Incident-Response-and-Capstone/Week6_Task18-Capstone.pdf) | 10/10 |
 
 ---
 
