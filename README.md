@@ -46,15 +46,23 @@ This repository documents my hands-on practical labs, technical reports, and def
 | **Task 13** | **Phishing Email Analysis** | Email header analysis (`From`, `Return-Path`, `SPF`/`DKIM`), spoofing & social engineering red flags, safe URL inspection via VirusTotal, final verdict reporting, TryHackMe (*Phishing Analysis Fundamentals*) | [View Report](./Week-05-Phishing-ThreatIntel-and-Incident-Detection/Week5_Task13.pdf) | 10/10 |
 | **Task 14** | **Threat Intelligence & IOCs** | IOC types (IPs, domains, URLs, file hashes), IP reputation checks on AbuseIPDB, hash lookups on VirusTotal, evidence-based verdicts, TryHackMe (*Threat Intelligence Tools*, *Intro to Cyber Threat Intel*) | [View Report](./Week-05-Phishing-ThreatIntel-and-Incident-Detection/Week5_Task14.pdf) | 10/10 |
 | **Task 15** | **Incident Detection — Investigate an Attack in Logs** | Detecting failed-login/brute-force spikes (`Event ID 4625`), identifying source IPs & attempt counts, checking for correlated successes (`Event ID 4624`), building an attack timeline, TryHackMe (*Investigating Windows*, *Juicy Details*) | [View Report](./Week-05-Phishing-ThreatIntel-and-Incident-Detection/Week5_Task15.pdf) | 10/10 |
+
+### Week 6: Incident Response, Live Alert Triage & Capstone
+| Task | Topic | Key Concepts & Practical Work | Report | Score |
+| :--- | :--- | :--- | :--- | :--- |
+| **Task 16** | **Incident Response Process (NIST Phases)** | 6 NIST IR phases, short- vs. long-term containment, L1-to-L2 escalation criteria, May 2017 NHS WannaCry case study, TryHackMe (*Introduction to SIEM*) | [View Report](./Week-06-Incident-Response-and-Capstone/Week6_Task16.pdf) | 10/10 |
+| **Task 17** | **Hands-on Investigation (LetsDefend)** | Alert **SOC336** (EventID 314, CVE-2025-21298 RTF/OLE RCE) triage, VirusTotal enrichment, `OUTLOOK.EXE` → `cmd.exe` → `regsvr32.exe` analysis, host containment & True Positive closure, TryHackMe (*SOC L1 Alert Triage*) | [View Report](./Week-06-Incident-Response-and-Capstone/Week6_Task17.pdf) | 10/10 |
+| **Task 18** | **CAPSTONE — Full Incident Investigation + Report** | End-to-end investigation of Alert **SOC338** (EventID 316, Lumma Stealer via ClickFix), telemetry timeline, defanged IOCs, MITRE ATT&CK mapping, recommendations & True Positive closure | [View Report](./Week-06-Incident-Response-and-Capstone/Week6_Task18.pdf) | 10/10 |
+
 ---
 
 ## 🛠️ Tools & Platforms Used
-* **Virtualization:** Oracle VirtualBox
+**Virtualization:** Oracle VirtualBox
 * **Operating Systems:** Kali Linux, Windows 10
-* **Training & Labs:** TryHackMe
+* **SIEM & Querying:** Splunk Free, SPL (Search Processing Language)
+* **SOC Simulation & Training:** LetsDefend, TryHackMe
+* **Threat Intelligence & Analysis:** VirusTotal, AbuseIPDB, Email Header Analysis (`SPF`/`DKIM`)
 * **Packet & Network Analysis:** Wireshark, `ping`, `ipconfig`, `ip`, Windows Defender Firewall
 * **Log Analysis & Services:** Linux CLI (`grep`, `tail`), Windows Event Viewer, Apache HTTP Server (`apache2`)
-* **Frameworks:** MITRE ATT&CK, Lockheed Martin Cyber Kill Chain
-* **SIEM & Querying:** Splunk Free, SPL (Search Processing Language), Wazuh
-* **Threat Intelligence & Analysis:** VirusTotal, AbuseIPDB, Cisco Talos Intelligence, Incident detection and response, Email Header Analysis (`SPF`/`DKIM`)
+* **Frameworks:** MITRE ATT&CK, Lockheed Martin Cyber Kill Chain, NIST SP 800-61
 ---
