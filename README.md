@@ -1,14 +1,11 @@
 # TechBiz-SOC-Analyst-Internship
-# 🛡️ SOC Analyst Internship — TechBiz Academy
+# 🛡️ SOC Analyst Internship | TechBiz Academy
 
 This repository documents my hands-on practical labs, technical reports, and defensive security exercises completed during my **SOC Analyst Internship** at **TechBiz Academy**.
 
+<img width="1265" height="882" alt="image" src="https://github.com/user-attachments/assets/695a1c52-ba7b-4213-88a9-949356b3cac8" />
 
 
-<img width="591" height="719" alt="image" src="https://github.com/user-attachments/assets/04d08edd-62a1-4032-91bd-ad7ca8b2957d" />
-
-
----
 
 ## 📂 Weekly Tasks & Reports
 
